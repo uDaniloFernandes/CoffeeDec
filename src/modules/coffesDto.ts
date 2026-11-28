@@ -1,4 +1,4 @@
-import { IsNumber, IsString, IsArray } from 'class-validator';
+import { IsNumber, IsString, IsArray, IsDate } from 'class-validator';
 
 export class CoffeeDto {
   @IsNumber()
@@ -21,4 +21,10 @@ export class CoffeeDto {
 
   @IsNumber()
   quantidade: number;
+
+  @IsString()
+  start_date: string;
+
+  @IsString()
+  end_date: string;
 }
